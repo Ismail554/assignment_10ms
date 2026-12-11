@@ -1,0 +1,124 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM. Please join 5 minutes early so we can start the trigonometry revision on time.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে। ত্রিকোণমিতি রিভিশন সময়মতো শুরু করতে ৫ মিনিট আগে যুক্ত হোন।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early with your admit card and stable internet connection.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। প্রবেশপত্র এবং স্থিতিশীল ইন্টারনেট সংযোগ নিয়ে ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The final term exam routine for Physics, Chemistry, and Higher Math has been published. Check your batch schedule carefully.",
+      "body_bn": "পদার্থবিজ্ঞান, রসায়ন এবং উচ্চতর গণিতের চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। আপনার ব্যাচের সময়সূচি মনোযোগ দিয়ে দেখে নিন।",
+      "published_at": "08:30:00",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A special doubt-solving live session for Organic Chemistry has been added to Friday's schedule at 7 PM.",
+      "body_bn": "অর্গানিক কেমিস্ট্রির জন্য একটি বিশেষ সমস্যা সমাধান লাইভ সেশন শুক্রবার সন্ধ্যা ৭টায় যুক্ত করা হয়েছে।",
+      "published_at": "14:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_005",
+      "category": "general",
+      "title_en": "Scholarship form deadline",
+      "title_bn": "বৃত্তির আবেদনের শেষ সময়",
+      "body_en": "Submit your merit scholarship verification form before Thursday 6 PM. Incomplete submissions cannot be reviewed.",
+      "body_bn": "বৃহস্পতিবার সন্ধ্যা ৬টার আগে আপনার মেধাবৃত্তি যাচাইকরণ ফর্ম জমা দিন। অসম্পূর্ণ আবেদন পর্যালোচনা করা হবে না।",
+      "published_at": "11:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_006",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday. Regular live sessions will resume on Tuesday morning.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে। মঙ্গলবার সকাল থেকে নিয়মিত লাইভ ক্লাস পুনরায় শুরু হবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_007",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest bug fixes, smoother video playback, and faster offline note syncing.",
+      "body_bn": "সর্বশেষ বাগ ফিক্স, মসৃণ ভিডিও প্লেব্যাক এবং দ্রুত অফলাইন নোট সিঙ্কিং পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English grammar class recording and annotated PDF slides are now available in your course library.",
+      "body_bn": "গতকালের ইংরেজি গ্রামার ক্লাসের রেকর্ডিং এবং টীকাযুক্ত পিডিএফ স্লাইড এখন আপনার কোর্স লাইব্রেরিতে পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Weekly quiz results out",
+      "title_bn": "সাপ্তাহিক কুইজের ফলাফল প্রকাশিত",
+      "body_en": "Scores and detailed answer explanations for Weekly Quiz 4 are now unlocked in the performance tab.",
+      "body_bn": "সাপ্তাহিক কুইজ ৪-এর নম্বর এবং বিস্তারিত উত্তর ব্যাখ্যা এখন পারফরম্যান্স ট্যাবে দেখা যাচ্ছে।",
+      "published_at": "13:10:00",
+      "is_read": true
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Practice sheet uploaded",
+      "title_bn": "অনুশীলন শীট আপলোড হয়েছে",
+      "body_en": "Chapter 5 Vector Calculus practice worksheet with 25 solved examples has been uploaded for extra practice.",
+      "body_bn": "অতিরিক্ত অনুশীলনের জন্য ২৫টি সমাধান করা উদাহরণসহ অধ্যায় ৫ ভেক্টর ক্যালকুলাস অনুশীলন শীট আপলোড করা হয়েছে।",
+      "published_at": "10:05:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "exams",
+      "title_en": "Mock viva guidelines",
+      "title_bn": "মক ভাইভা নির্দেশিকা",
+      "body_en": "Review the 10-minute viva checklist and microphone setup instructions before your scheduled slot.",
+      "body_bn": "আপনার নির্ধারিত সময়ের আগে ১০ মিনিটের ভাইভা চেকলিস্ট এবং মাইক্রোফোন সেটআপ নির্দেশনা দেখে নিন।",
+      "published_at": "15:40:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Maintenance window",
+      "title_bn": "রক্ষণাবেক্ষণ বিজ্ঞপ্তি",
+      "body_en": "Scheduled server maintenance will run this Saturday from 2:00 AM to 3:00 AM. Downloads may pause briefly.",
+      "body_bn": "এই শনিবার রাত ২:০০টা থেকে ৩:০০টা পর্যন্ত নির্ধারিত সার্ভার রক্ষণাবেক্ষণ চলবে। ডাউনলোড সাময়িকভাবে বিরতি নিতে পারে।",
+      "published_at": "21:15:00",
+      "is_read": true
+    }
+  ]
+}

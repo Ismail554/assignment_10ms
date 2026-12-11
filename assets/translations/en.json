@@ -1,0 +1,55 @@
+{
+  "app_title": "Notice 101",
+  "notices_title": "Notices",
+  "mark_all_read": "Mark all read",
+  "new_badge": "New",
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "empty": {
+    "all_title": "No notices yet",
+    "all_subtitle": "New notices from your school show up here",
+    "unread_title": "You're all caught up",
+    "unread_subtitle": "You have read all your notices.",
+    "category_title": "No notices in this category",
+    "category_subtitle": "Try another filter or pull to refresh."
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "subtitle": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "snackbar": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_all_failed": "Couldn't mark all as read",
+    "retry": "RETRY"
+  },
+  "options": {
+    "title": "Settings & Debug",
+    "language": "Language",
+    "english": "English",
+    "bangla": "বাংলা",
+    "appearance": "Appearance",
+    "light_mode": "Light",
+    "dark_mode": "Dark",
+    "debug_title": "Mock API Debug",
+    "fail_next_load": "Fail next load (once)",
+    "fail_next_save": "Fail next save (once)",
+    "force_empty": "Force empty list",
+    "reset_read_state": "Reset local read state"
+  },
+  "semantics": {
+    "unread_notice": "Unread notice",
+    "read_notice": "Read notice",
+    "options_button": "Open settings and debug options"
+  }
+}

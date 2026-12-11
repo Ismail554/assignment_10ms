@@ -1,0 +1,55 @@
+{
+  "app_title": "নোটিশ ১০১",
+  "notices_title": "বিজ্ঞপ্তি",
+  "mark_all_read": "সবগুলো পঠিত করুন",
+  "new_badge": "নতুন",
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "empty": {
+    "all_title": "এখনও কোনো বিজ্ঞপ্তি নেই",
+    "all_subtitle": "আপনার স্কুলের নতুন বিজ্ঞপ্তি এখানে দেখা যাবে",
+    "unread_title": "সব বিজ্ঞপ্তি পড়া হয়েছে",
+    "unread_subtitle": "আপনি সব বিজ্ঞপ্তি পড়ে ফেলেছেন।",
+    "category_title": "এই বিভাগে কোনো বিজ্ঞপ্তি নেই",
+    "category_subtitle": "অন্য ফিল্টার বেছে নিন অথবা রিফ্রেশ করতে নিচে টানুন।"
+  },
+  "error": {
+    "title": "বিজ্ঞপ্তি লোড করা যায়নি",
+    "subtitle": "আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "snackbar": {
+    "mark_read_failed": "পঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সবগুলো পঠিত করা যায়নি",
+    "retry": "আবার চেষ্টা"
+  },
+  "options": {
+    "title": "সেটিংস ও ডিবাগ",
+    "language": "ভাষা",
+    "english": "English",
+    "bangla": "বাংলা",
+    "appearance": "থিম",
+    "light_mode": "লাইট",
+    "dark_mode": "ডার্ক",
+    "debug_title": "মক এপিআই ডিবাগ",
+    "fail_next_load": "পরের লোড ব্যর্থ করুন (একবার)",
+    "fail_next_save": "পরের সেভ ব্যর্থ করুন (একবার)",
+    "force_empty": "খালি তালিকা দেখান",
+    "reset_read_state": "পঠিত অবস্থা রিসেট করুন"
+  },
+  "semantics": {
+    "unread_notice": "অপঠিত বিজ্ঞপ্তি",
+    "read_notice": "পঠিত বিজ্ঞপ্তি",
+    "options_button": "সেটিংস এবং ডিবাগ অপশন খুলুন"
+  }
+}
