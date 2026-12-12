@@ -1,5 +1,5 @@
 {
-  "app_title": "Notice 101",
+  "app_title": "10 Minutes School",
   "notices_title": "Notices",
   "mark_all_read": "Mark all read",
   "new_badge": "New",
@@ -31,7 +31,11 @@
   "snackbar": {
     "mark_read_failed": "Couldn't mark as read",
     "mark_all_failed": "Couldn't mark all as read",
-    "retry": "RETRY"
+    "retry": "RETRY",
+    "mark_unread_failed": "Couldn't mark as unread",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "undo": "UNDO"
   },
   "options": {
     "title": "Settings & Debug",
@@ -50,6 +54,16 @@
   "semantics": {
     "unread_notice": "Unread notice",
     "read_notice": "Read notice",
-    "options_button": "Open settings and debug options"
+    "options_button": "Open settings and debug options",
+    "swipe_hint": "Swipe left or right to mark read or unread",
+    "brand_logo": "10 Minute School"
+  },
+  "swipe": {
+    "mark_read": "Mark read",
+    "mark_unread": "Mark unread"
+  },
+  "time": {
+    "am": "AM",
+    "pm": "PM"
   }
 }

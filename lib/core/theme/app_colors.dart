@@ -28,6 +28,31 @@ abstract final class AppColors {
   static const Color darkSkeletonBase = Color(0xFF182C38);
   static const Color darkSkeletonHi = Color(0xFF223C4C);
   static const Color darkErrorBg = Color(0xFF3A1D22);
+
+  /// Maps dark charcoal (#231F20) pixels in ms_logo.png to darkText (#F1F5F9)
+  /// while keeping the vivid red (#EB2026) clock/check accent intact.
+  static const ColorFilter darkLogoFilter = ColorFilter.matrix(<double>[
+    0,
+    0,
+    0,
+    0,
+    241,
+    -1,
+    0,
+    0,
+    0,
+    280,
+    -1,
+    0,
+    0,
+    0,
+    284,
+    0,
+    0,
+    0,
+    1,
+    0,
+  ]);
 }
 
 abstract final class AppSpacing {
