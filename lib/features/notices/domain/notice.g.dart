@@ -8,11 +8,7 @@ part of 'notice.dart';
 
 _Notice _$NoticeFromJson(Map<String, dynamic> json) => _Notice(
   id: json['id'] as String,
-  category: $enumDecode(
-    _$NoticeCategoryEnumMap,
-    json['category'],
-    unknownValue: NoticeCategory.general,
-  ),
+  category: $enumDecode(_$NoticeCategoryEnumMap, json['category'], unknownValue: NoticeCategory.general),
   titleEn: json['title_en'] as String,
   titleBn: json['title_bn'] as String,
   bodyEn: json['body_en'] as String,
@@ -48,13 +44,7 @@ const _$NoticeCategoryEnumMap = {
 @ProviderFor(noticeRepository)
 final noticeRepositoryProvider = NoticeRepositoryProvider._();
 
-final class NoticeRepositoryProvider
-    extends
-        $FunctionalProvider<
-          NoticeRepository,
-          NoticeRepository,
-          NoticeRepository
-        >
+final class NoticeRepositoryProvider extends $FunctionalProvider<NoticeRepository, NoticeRepository, NoticeRepository>
     with $Provider<NoticeRepository> {
   NoticeRepositoryProvider._()
     : super(
@@ -72,8 +62,7 @@ final class NoticeRepositoryProvider
 
   @$internal
   @override
-  $ProviderElement<NoticeRepository> $createElement($ProviderPointer pointer) =>
-      $ProviderElement(pointer);
+  $ProviderElement<NoticeRepository> $createElement($ProviderPointer pointer) => $ProviderElement(pointer);
 
   @override
   NoticeRepository create(Ref ref) {
@@ -82,10 +71,7 @@ final class NoticeRepositoryProvider
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(NoticeRepository value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<NoticeRepository>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<NoticeRepository>(value));
   }
 }
 

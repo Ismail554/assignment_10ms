@@ -13,12 +13,7 @@ part of 'notice_repository_impl.dart';
 final mockNoticeAdapterProvider = MockNoticeAdapterProvider._();
 
 final class MockNoticeAdapterProvider
-    extends
-        $FunctionalProvider<
-          MockNoticeAdapter,
-          MockNoticeAdapter,
-          MockNoticeAdapter
-        >
+    extends $FunctionalProvider<MockNoticeAdapter, MockNoticeAdapter, MockNoticeAdapter>
     with $Provider<MockNoticeAdapter> {
   MockNoticeAdapterProvider._()
     : super(
@@ -36,9 +31,7 @@ final class MockNoticeAdapterProvider
 
   @$internal
   @override
-  $ProviderElement<MockNoticeAdapter> $createElement(
-    $ProviderPointer pointer,
-  ) => $ProviderElement(pointer);
+  $ProviderElement<MockNoticeAdapter> $createElement($ProviderPointer pointer) => $ProviderElement(pointer);
 
   @override
   MockNoticeAdapter create(Ref ref) {
@@ -47,10 +40,7 @@ final class MockNoticeAdapterProvider
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(MockNoticeAdapter value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<MockNoticeAdapter>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<MockNoticeAdapter>(value));
   }
 }
 
@@ -59,8 +49,7 @@ String _$mockNoticeAdapterHash() => r'a6511882214b5575e66c8cac62cf77222a1ea175';
 @ProviderFor(noticesDio)
 final noticesDioProvider = NoticesDioProvider._();
 
-final class NoticesDioProvider extends $FunctionalProvider<Dio, Dio, Dio>
-    with $Provider<Dio> {
+final class NoticesDioProvider extends $FunctionalProvider<Dio, Dio, Dio> with $Provider<Dio> {
   NoticesDioProvider._()
     : super(
         from: null,
@@ -77,8 +66,7 @@ final class NoticesDioProvider extends $FunctionalProvider<Dio, Dio, Dio>
 
   @$internal
   @override
-  $ProviderElement<Dio> $createElement($ProviderPointer pointer) =>
-      $ProviderElement(pointer);
+  $ProviderElement<Dio> $createElement($ProviderPointer pointer) => $ProviderElement(pointer);
 
   @override
   Dio create(Ref ref) {
@@ -87,10 +75,7 @@ final class NoticesDioProvider extends $FunctionalProvider<Dio, Dio, Dio>
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(Dio value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<Dio>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<Dio>(value));
   }
 }
 

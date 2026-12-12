@@ -13,12 +13,7 @@ part of 'app_providers.dart';
 final sharedPreferencesProvider = SharedPreferencesProvider._();
 
 final class SharedPreferencesProvider
-    extends
-        $FunctionalProvider<
-          SharedPreferences,
-          SharedPreferences,
-          SharedPreferences
-        >
+    extends $FunctionalProvider<SharedPreferences, SharedPreferences, SharedPreferences>
     with $Provider<SharedPreferences> {
   SharedPreferencesProvider._()
     : super(
@@ -36,9 +31,7 @@ final class SharedPreferencesProvider
 
   @$internal
   @override
-  $ProviderElement<SharedPreferences> $createElement(
-    $ProviderPointer pointer,
-  ) => $ProviderElement(pointer);
+  $ProviderElement<SharedPreferences> $createElement($ProviderPointer pointer) => $ProviderElement(pointer);
 
   @override
   SharedPreferences create(Ref ref) {
@@ -47,10 +40,7 @@ final class SharedPreferencesProvider
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(SharedPreferences value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<SharedPreferences>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<SharedPreferences>(value));
   }
 }
 
@@ -59,8 +49,7 @@ String _$sharedPreferencesHash() => r'a8280e9a67b889de683447d47d76db22e9463479';
 @ProviderFor(ThemeModeController)
 final themeModeControllerProvider = ThemeModeControllerProvider._();
 
-final class ThemeModeControllerProvider
-    extends $NotifierProvider<ThemeModeController, ThemeMode> {
+final class ThemeModeControllerProvider extends $NotifierProvider<ThemeModeController, ThemeMode> {
   ThemeModeControllerProvider._()
     : super(
         from: null,
@@ -81,15 +70,11 @@ final class ThemeModeControllerProvider
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(ThemeMode value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<ThemeMode>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<ThemeMode>(value));
   }
 }
 
-String _$themeModeControllerHash() =>
-    r'f201dc48e0ab0936a74e51cc5f2ee2c1191f4787';
+String _$themeModeControllerHash() => r'f201dc48e0ab0936a74e51cc5f2ee2c1191f4787';
 
 abstract class _$ThemeModeController extends $Notifier<ThemeMode> {
   ThemeMode build();
@@ -98,13 +83,7 @@ abstract class _$ThemeModeController extends $Notifier<ThemeMode> {
   WhenComplete runBuild() {
     final ref = this.ref as $Ref<ThemeMode, ThemeMode>;
     final element =
-        ref.element
-            as $ClassProviderElement<
-              AnyNotifier<ThemeMode, ThemeMode>,
-              ThemeMode,
-              Object?,
-              Object?
-            >;
+        ref.element as $ClassProviderElement<AnyNotifier<ThemeMode, ThemeMode>, ThemeMode, Object?, Object?>;
     return element.handleCreate(ref, build);
   }
 }
@@ -133,10 +112,7 @@ final class MockDebugProvider extends $NotifierProvider<MockDebug, DebugFlags> {
 
   /// {@macro riverpod.override_with_value}
   Override overrideWithValue(DebugFlags value) {
-    return $ProviderOverride(
-      origin: this,
-      providerOverride: $SyncValueProvider<DebugFlags>(value),
-    );
+    return $ProviderOverride(origin: this, providerOverride: $SyncValueProvider<DebugFlags>(value));
   }
 }
 
@@ -149,13 +125,7 @@ abstract class _$MockDebug extends $Notifier<DebugFlags> {
   WhenComplete runBuild() {
     final ref = this.ref as $Ref<DebugFlags, DebugFlags>;
     final element =
-        ref.element
-            as $ClassProviderElement<
-              AnyNotifier<DebugFlags, DebugFlags>,
-              DebugFlags,
-              Object?,
-              Object?
-            >;
+        ref.element as $ClassProviderElement<AnyNotifier<DebugFlags, DebugFlags>, DebugFlags, Object?, Object?>;
     return element.handleCreate(ref, build);
   }
 }

@@ -12,8 +12,7 @@ part of 'notices_view_model.dart';
 @ProviderFor(NoticesViewModel)
 final noticesViewModelProvider = NoticesViewModelProvider._();
 
-final class NoticesViewModelProvider
-    extends $AsyncNotifierProvider<NoticesViewModel, NoticesState> {
+final class NoticesViewModelProvider extends $AsyncNotifierProvider<NoticesViewModel, NoticesState> {
   NoticesViewModelProvider._()
     : super(
         from: null,

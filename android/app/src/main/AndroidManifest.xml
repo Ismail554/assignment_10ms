@@ -2,7 +2,7 @@
     <!-- Needed in release builds: the mock API checks real connectivity to show the offline error state. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="assignment"
+        android:label="10 Minutes School"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

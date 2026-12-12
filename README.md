@@ -2,7 +2,7 @@
 
 A single-screen, bilingual (**English** & **Bangla**) student notice board built with **Flutter**, **Dart 3**, `flutter_riverpod`, `go_router`, `dio`, `freezed`, and `easy_localization`.
 
-[▶ Demo Video (`28.6s`, 60 fps)](docs/media/notice_101_demo.mp4) · [Quick Start](#quick-start) · [AI Prompts Log (`docs/AI_PROMPTS.md`)](docs/AI_PROMPTS.md)
+[▶ Demo Video (`28.7s`, 60 fps)](docs/media/notice_101_demo.mp4) · [Quick Start](#quick-start) · [AI Prompts Log (`docs/AI_PROMPTS.md`)](docs/AI_PROMPTS.md)
 
 ---
 
